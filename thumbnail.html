@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honeytoken Threat Intelligence - Thumbnail</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a202c;
+            padding: 20px;
+        }
+        
+        .thumbnail {
+            width: 1200px;
+            height: 630px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* Animated background pattern */
+        .bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.1;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.05) 35px, rgba(255,255,255,.05) 70px);
+        }
+        
+        /* Decorative circles */
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .circle1 { width: 400px; height: 400px; top: -200px; right: -100px; }
+        .circle2 { width: 300px; height: 300px; bottom: -150px; left: -100px; }
+        .circle3 { width: 200px; height: 200px; top: 50%; right: 10%; opacity: 0.05; }
+        
+        .content {
+            position: relative;
+            z-index: 10;
+            padding: 60px 80px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .top-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .icon {
+            font-size: 120px;
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .title-section h1 {
+            font-size: 58px;
+            font-weight: 800;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .title-section p {
+            font-size: 28px;
+            color: rgba(255, 255, 255, 0.95);
+            font-weight: 500;
+            font-style: italic;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .feature h3 {
+            font-size: 20px;
+            color: white;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        
+        .feature p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+        
+        .bottom-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        
+        .tech-stack {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .tech-badge {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 15px;
+            font-weight: 700;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            white-space: nowrap;
+        }
+        
+        .stats {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .stat {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 15px 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .stat-value {
+            font-size: 32px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .corner-badge {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            color: #667eea;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 800;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="thumbnail">
+        <div class="bg-pattern"></div>
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+        
+        <div class="corner-badge">
+            🔥 SERVERLESS SECURITY
+        </div>
+        
+        <div class="content">
+            <div class="top-section">
+                <div class="icon">🍯🔒</div>
+                <div class="title-section">
+                    <h1>Honeytoken Threat<br>Intelligence System</h1>
+                    <p>Trap attackers using AWS serverless infrastructure</p>
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <h3>⚡ Real-Time Detection</h3>
+                    <p>30-second response time</p>
+                </div>
+                <div class="feature">
+                    <h3>🤖 Fully Automated</h3>
+                    <p>Zero manual intervention</p>
+                </div>
+                <div class="feature">
+                    <h3>💰 Cost-Effective</h3>
+                    <p>~$5/month operation</p>
+                </div>
+            </div>
+            
+            <div class="bottom-section">
+                <div class="tech-stack">
+                    <span class="tech-badge">AWS Lambda</span>
+                    <span class="tech-badge">CloudTrail</span>
+                    <span class="tech-badge">DynamoDB</span>
+                    <span class="tech-badge">WAF</span>
+                    <span class="tech-badge">Terraform</span>
+                    <span class="tech-badge">Python</span>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Automated</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">0%</div>
+                        <div class="stat-label">False +</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Instructions for taking screenshot
+        console.log('%c📸 THUMBNAIL READY!', 'font-size: 20px; font-weight: bold; color: #667eea;');
+        console.log('%cTo save:', 'font-size: 14px; color: #666;');
+        console.log('1. Right-click on the image');
+        console.log('2. Select "Inspect Element"');
+        console.log('3. Right-click on <div class="thumbnail"> in DevTools');
+        console.log('4. Select "Capture node screenshot"');
+        console.log('\nOr use Cmd/Ctrl + P to print/save as PDF');
+    </script>
+</body>
+</html>

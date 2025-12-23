@@ -1,0 +1,17 @@
+# Terraform configuration for Honeytoken Threat Intelligence System
+# Copy this file to terraform.tfvars and fill in your values
+
+# Required Variables
+aws_region            = "us-east-1"
+environment           = "dev"
+alert_email           = "your-email@example.com"
+canary_access_key_id  = ""  # Leave empty to auto-generate, or provide existing canary key
+
+# Optional Variables
+# project_name                = "honeytoken-threat-intel"
+# waf_scope                   = "REGIONAL"  # or "CLOUDFRONT"
+# enable_cloudtrail           = true
+# cloudtrail_bucket_name      = ""
+# lambda_memory_size          = 256
+# lambda_timeout              = 60
+# threat_log_retention_days   = 90
